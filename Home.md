@@ -113,13 +113,13 @@ model User {
 <hr data-start="3096" data-end="3099" class="">
 <h2 data-start="3101" data-end="3123" class="">🚀 Deployment Stack</h2>
 <div class="pointer-events-none relative left-[50%]! flex w-[100cqw] translate-x-[-50%] justify-center *:pointer-events-auto"><div class="tableContainer horzScrollShadows">
-Layer | Service
--- | --
-Backend | Render
-Frontend | Vercel → Moved to Render
-Database | Neon (PostgreSQL)
-Cloud | Google Drive
-Notes | Subdomain + cookie issues with secure browsers like Brave
+
+| Layer | Service |
+|-------|---------|
+| Backend | Render |
+| Frontend | Vercel → Moved to Render |
+| Database | Neon (PostgreSQL) |
+| Cloud | Google Drive |
 
 </div></div>
 <hr data-start="3392" data-end="3395" class="">
