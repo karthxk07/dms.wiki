@@ -1,5 +1,7 @@
 # 📘 Document Management System – Docs
 
+![image](https://github.com/user-attachments/assets/a87f2323-31cb-4f3f-93da-555555dd13c4)
+
 ## 🗂 Overview
 The Document Management System (DMS) allows users to organize, upload, and manage documents within groups using a secure and role-based structure. Admins can create groups, add participants, and manage files. All file uploads are backed by Google Drive.
 
